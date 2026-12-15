@@ -1,0 +1,6 @@
+{
+  "name": "CloudRail — CI/CD Pipeline & GitHub Deployment Console",
+  "description": "Configure cloud CI/CD pipelines, inspect live GitHub repository runs, generate production GitHub Actions workflows, and manage GitHub deployment links across Cloud Run, AWS ECS, Azure, and GitHub Pages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
